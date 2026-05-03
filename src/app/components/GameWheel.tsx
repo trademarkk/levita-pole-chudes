@@ -88,17 +88,17 @@ export function GameWheel({ spinning, result }: GameWheelProps) {
   }, [spinning, result]);
 
   return (
-    <div className="relative flex flex-col items-center mx-auto" style={{ width: "min(100%, 500px)", height: 540 }}>
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-0.5 h-12 bg-gradient-to-b from-amber-300/90 to-transparent blur-[2px]" />
-      <div className="absolute top-0 left-[38%] w-px h-10 bg-gradient-to-b from-cyan-300/70 to-transparent blur-[2px]" />
-      <div className="absolute top-0 right-[38%] w-px h-10 bg-gradient-to-b from-pink-300/70 to-transparent blur-[2px]" />
+    <div className="relative flex flex-col items-center mx-auto h-[360px] w-full max-w-[340px] sm:h-[440px] sm:max-w-[420px] lg:h-[540px] lg:max-w-[500px]">
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-0.5 h-8 sm:h-12 bg-gradient-to-b from-amber-300/90 to-transparent blur-[2px]" />
+      <div className="absolute top-0 left-[38%] w-px h-8 sm:h-10 bg-gradient-to-b from-cyan-300/70 to-transparent blur-[2px]" />
+      <div className="absolute top-0 right-[38%] w-px h-8 sm:h-10 bg-gradient-to-b from-pink-300/70 to-transparent blur-[2px]" />
 
       <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-        <div className="w-96 h-96 rounded-full bg-gradient-to-br from-purple-600/25 via-pink-500/15 to-cyan-500/20 blur-[60px] animate-pulse" />
+        <div className="h-64 w-64 rounded-full bg-gradient-to-br from-purple-600/25 via-pink-500/15 to-cyan-500/20 blur-[45px] animate-pulse sm:h-80 sm:w-80 lg:h-96 lg:w-96 lg:blur-[60px]" />
       </div>
 
       <div className="relative z-30 mb-[-6px]">
-        <svg width="48" height="36" viewBox="0 0 48 36">
+        <svg className="h-7 w-10 sm:h-9 sm:w-12" viewBox="0 0 48 36">
           <defs>
             <linearGradient id="ptrGrad" x1="0" y1="0" x2="0" y2="1">
               <stop offset="0%" stopColor="#fcd34d" />
@@ -118,7 +118,7 @@ export function GameWheel({ spinning, result }: GameWheelProps) {
         </svg>
       </div>
 
-      <svg viewBox="0 0 400 400" width="100%" height="470" style={{ zIndex: 10, position: "relative", overflow: "visible", maxWidth: 470 }}>
+      <svg viewBox="0 0 400 400" width="100%" height="100%" className="max-h-[330px] max-w-[330px] sm:max-h-[410px] sm:max-w-[410px] lg:max-h-[470px] lg:max-w-[470px]" style={{ zIndex: 10, position: "relative", overflow: "visible" }}>
         <defs>
           <filter id="outerGlow" x="-30%" y="-30%" width="160%" height="160%">
             <feGaussianBlur stdDeviation="6" result="blur" />
@@ -220,7 +220,7 @@ export function GameWheel({ spinning, result }: GameWheelProps) {
         })}
       </svg>
 
-      <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-72 h-16 bg-gradient-to-t from-purple-500/20 via-pink-400/10 to-transparent blur-2xl" />
+      <div className="absolute bottom-0 left-1/2 h-12 w-56 -translate-x-1/2 bg-gradient-to-t from-purple-500/20 via-pink-400/10 to-transparent blur-2xl sm:h-16 sm:w-72" />
     </div>
   );
 }

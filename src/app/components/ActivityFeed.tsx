@@ -38,7 +38,7 @@ export function ActivityFeed({ items }: ActivityFeedProps) {
   return (
     <div className="relative">
       <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 via-pink-500/20 to-purple-500/20 rounded-2xl blur-xl" />
-      <div className="relative bg-gradient-to-br from-slate-900 via-purple-950 to-slate-900 rounded-2xl p-6 border-3 border-purple-500/40 shadow-[0_0_40px_rgba(168,85,247,0.4),inset_0_2px_20px_rgba(168,85,247,0.05)] overflow-hidden">
+      <div className="relative overflow-hidden rounded-2xl border-2 border-purple-500/40 bg-gradient-to-br from-slate-900 via-purple-950 to-slate-900 p-5 shadow-[0_0_40px_rgba(168,85,247,0.4),inset_0_2px_20px_rgba(168,85,247,0.05)] sm:border-3 sm:p-6">
         <div className="absolute top-0 left-0 right-0 h-1/3 bg-gradient-to-b from-white/5 to-transparent rounded-t-2xl" />
         <h3 className="relative text-xl bg-gradient-to-r from-purple-200 via-pink-200 to-purple-200 bg-clip-text text-transparent mb-5 uppercase tracking-widest" style={{ fontWeight: 800 }}>
           Последние события
@@ -49,16 +49,16 @@ export function ActivityFeed({ items }: ActivityFeedProps) {
           {items.map((item) => {
             const cs = getColorStyle(item.type);
             return (
-              <div key={item.id} className={`p-4 rounded-xl border-2 ${cs.border} bg-gradient-to-br ${cs.bg} transition-all duration-300 hover:scale-[1.02] relative overflow-hidden group`} style={{ boxShadow: cs.glow }}>
+              <div key={item.id} className={`group relative overflow-hidden rounded-xl border-2 p-3 transition-all duration-300 hover:scale-[1.02] sm:p-4 ${cs.border} bg-gradient-to-br ${cs.bg}`} style={{ boxShadow: cs.glow }}>
                 <div className="absolute top-0 left-0 right-0 h-1/2 bg-gradient-to-b from-white/5 to-transparent" />
                 <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
-                <div className="relative flex items-center gap-4">
+                <div className="relative flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
                   <div className="text-2xl drop-shadow-[0_0_10px_currentColor] flex-shrink-0">{getIcon(item.type)}</div>
                   <div className="flex-1 min-w-0">
                     <p className="text-white text-sm mb-1" style={{ fontWeight: 600 }}>{item.player}</p>
                     <p className="text-gray-400 text-xs leading-snug">{item.action}</p>
                   </div>
-                  <div className="flex items-center gap-2 flex-shrink-0">
+                  <div className="flex flex-wrap items-center gap-2 sm:flex-shrink-0">
                     {item.type === "spins" && item.spinCount !== undefined && (
                       <div className={`px-3 py-1.5 rounded-lg border ${cs.badgeBg} flex items-center gap-1.5`}>
                         <span className="text-sm">🎡</span>

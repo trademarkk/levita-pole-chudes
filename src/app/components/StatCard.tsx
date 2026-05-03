@@ -49,25 +49,25 @@ export function StatCard({ title, value, subtitle, icon, color = 'purple' }: Sta
       <div className={`absolute inset-0 bg-gradient-to-br ${style.bg} rounded-2xl blur-xl opacity-50 group-hover:opacity-70 transition-opacity duration-300`} />
 
       <div className={`
-        relative p-7 rounded-2xl border-3 bg-gradient-to-br ${style.bg} ${style.border}
+        relative rounded-2xl border-2 bg-gradient-to-br ${style.bg} ${style.border} p-5 sm:border-3 sm:p-6 lg:p-7
         hover:scale-105 transition-all duration-300 overflow-hidden
       `} style={{ boxShadow: style.glow }}>
         <div className="absolute top-0 left-0 right-0 h-1/2 bg-gradient-to-b from-white/5 to-transparent" />
 
         <div className="relative">
-          <div className="flex items-start justify-between mb-5">
+          <div className="mb-4 flex items-start justify-between sm:mb-5">
             <p className="text-xs text-gray-300 uppercase tracking-widest pr-2 leading-relaxed" style={{ fontWeight: 600 }}>{title}</p>
             {icon && (
-              <div className={`w-12 h-12 rounded-xl bg-gradient-to-br ${style.iconBg} flex items-center justify-center border-2 border-white/20 flex-shrink-0 relative overflow-hidden`}
+              <div className={`relative flex h-10 w-10 flex-shrink-0 items-center justify-center overflow-hidden rounded-xl border-2 border-white/20 bg-gradient-to-br ${style.iconBg} sm:h-12 sm:w-12`}
                 style={{ boxShadow: '0 0 20px rgba(255,255,255,0.1)' }}>
                 <div className="absolute inset-0 bg-gradient-to-b from-white/30 to-transparent rounded-xl" />
-                <span className="relative text-2xl drop-shadow-lg">{icon}</span>
+                <span className="relative text-xl drop-shadow-lg sm:text-2xl">{icon}</span>
               </div>
             )}
           </div>
 
-          <div className={`text-5xl mb-3 bg-gradient-to-r ${style.text} bg-clip-text text-transparent`}
-            style={{ fontWeight: 900, letterSpacing: '-0.02em' }}>
+          <div className={`mb-3 bg-gradient-to-r ${style.text} bg-clip-text text-3xl text-transparent sm:text-4xl lg:text-5xl`}
+            style={{ fontWeight: 900, letterSpacing: 0 }}>
             {value}
           </div>
 

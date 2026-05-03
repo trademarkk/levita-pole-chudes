@@ -88,7 +88,7 @@ function ActivityFeed({ items }) {
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "relative bg-gradient-to-br from-slate-900 via-purple-950 to-slate-900 rounded-2xl p-6 border-3 border-purple-500/40 shadow-[0_0_40px_rgba(168,85,247,0.4),inset_0_2px_20px_rgba(168,85,247,0.05)] overflow-hidden",
+                className: "relative overflow-hidden rounded-2xl border-2 border-purple-500/40 bg-gradient-to-br from-slate-900 via-purple-950 to-slate-900 p-5 shadow-[0_0_40px_rgba(168,85,247,0.4),inset_0_2px_20px_rgba(168,85,247,0.05)] sm:border-3 sm:p-6",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "absolute top-0 left-0 right-0 h-1/3 bg-gradient-to-b from-white/5 to-transparent rounded-t-2xl"
@@ -126,7 +126,7 @@ function ActivityFeed({ items }) {
                             items.map((item)=>{
                                 const cs = getColorStyle(item.type);
                                 return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    className: `p-4 rounded-xl border-2 ${cs.border} bg-gradient-to-br ${cs.bg} transition-all duration-300 hover:scale-[1.02] relative overflow-hidden group`,
+                                    className: `group relative overflow-hidden rounded-xl border-2 p-3 transition-all duration-300 hover:scale-[1.02] sm:p-4 ${cs.border} bg-gradient-to-br ${cs.bg}`,
                                     style: {
                                         boxShadow: cs.glow
                                     },
@@ -146,7 +146,7 @@ function ActivityFeed({ items }) {
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "relative flex items-center gap-4",
+                                            className: "relative flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4",
                                             children: [
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                     className: "text-2xl drop-shadow-[0_0_10px_currentColor] flex-shrink-0",
@@ -185,7 +185,7 @@ function ActivityFeed({ items }) {
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                    className: "flex items-center gap-2 flex-shrink-0",
+                                                    className: "flex flex-wrap items-center gap-2 sm:flex-shrink-0",
                                                     children: [
                                                         item.type === "spins" && item.spinCount !== undefined && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                             className: `px-3 py-1.5 rounded-lg border ${cs.badgeBg} flex items-center gap-1.5`,
@@ -424,28 +424,24 @@ function GameWheel({ spinning, result }) {
         result
     ]);
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        className: "relative flex flex-col items-center mx-auto",
-        style: {
-            width: "min(100%, 500px)",
-            height: 540
-        },
+        className: "relative flex flex-col items-center mx-auto h-[360px] w-full max-w-[340px] sm:h-[440px] sm:max-w-[420px] lg:h-[540px] lg:max-w-[500px]",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "absolute top-0 left-1/2 -translate-x-1/2 w-0.5 h-12 bg-gradient-to-b from-amber-300/90 to-transparent blur-[2px]"
+                className: "absolute top-0 left-1/2 -translate-x-1/2 w-0.5 h-8 sm:h-12 bg-gradient-to-b from-amber-300/90 to-transparent blur-[2px]"
             }, void 0, false, {
                 fileName: "[project]/src/app/components/GameWheel.tsx",
                 lineNumber: 92,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "absolute top-0 left-[38%] w-px h-10 bg-gradient-to-b from-cyan-300/70 to-transparent blur-[2px]"
+                className: "absolute top-0 left-[38%] w-px h-8 sm:h-10 bg-gradient-to-b from-cyan-300/70 to-transparent blur-[2px]"
             }, void 0, false, {
                 fileName: "[project]/src/app/components/GameWheel.tsx",
                 lineNumber: 93,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "absolute top-0 right-[38%] w-px h-10 bg-gradient-to-b from-pink-300/70 to-transparent blur-[2px]"
+                className: "absolute top-0 right-[38%] w-px h-8 sm:h-10 bg-gradient-to-b from-pink-300/70 to-transparent blur-[2px]"
             }, void 0, false, {
                 fileName: "[project]/src/app/components/GameWheel.tsx",
                 lineNumber: 94,
@@ -454,7 +450,7 @@ function GameWheel({ spinning, result }) {
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "absolute inset-0 flex items-center justify-center pointer-events-none",
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "w-96 h-96 rounded-full bg-gradient-to-br from-purple-600/25 via-pink-500/15 to-cyan-500/20 blur-[60px] animate-pulse"
+                    className: "h-64 w-64 rounded-full bg-gradient-to-br from-purple-600/25 via-pink-500/15 to-cyan-500/20 blur-[45px] animate-pulse sm:h-80 sm:w-80 lg:h-96 lg:w-96 lg:blur-[60px]"
                 }, void 0, false, {
                     fileName: "[project]/src/app/components/GameWheel.tsx",
                     lineNumber: 97,
@@ -468,8 +464,7 @@ function GameWheel({ spinning, result }) {
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "relative z-30 mb-[-6px]",
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
-                    width: "48",
-                    height: "36",
+                    className: "h-7 w-10 sm:h-9 sm:w-12",
                     viewBox: "0 0 48 36",
                     children: [
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("defs", {
@@ -590,12 +585,12 @@ function GameWheel({ spinning, result }) {
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
                 viewBox: "0 0 400 400",
                 width: "100%",
-                height: "470",
+                height: "100%",
+                className: "max-h-[330px] max-w-[330px] sm:max-h-[410px] sm:max-w-[410px] lg:max-h-[470px] lg:max-w-[470px]",
                 style: {
                     zIndex: 10,
                     position: "relative",
-                    overflow: "visible",
-                    maxWidth: 470
+                    overflow: "visible"
                 },
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("defs", {
@@ -1037,7 +1032,7 @@ function GameWheel({ spinning, result }) {
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "absolute bottom-0 left-1/2 -translate-x-1/2 w-72 h-16 bg-gradient-to-t from-purple-500/20 via-pink-400/10 to-transparent blur-2xl"
+                className: "absolute bottom-0 left-1/2 h-12 w-56 -translate-x-1/2 bg-gradient-to-t from-purple-500/20 via-pink-400/10 to-transparent blur-2xl sm:h-16 sm:w-72"
             }, void 0, false, {
                 fileName: "[project]/src/app/components/GameWheel.tsx",
                 lineNumber: 223,
@@ -1072,17 +1067,17 @@ function Navigation({ currentView, onViewChange, isManager, roomCode, seasonTitl
         {
             id: "dashboard",
             label: "Игра",
-            icon: "🎮"
+            icon: "◉"
         },
         {
             id: "leaderboard",
             label: "Лидеры",
-            icon: "🏆"
+            icon: "♛"
         },
         {
             id: "prizes",
             label: "Призы",
-            icon: "🎁"
+            icon: "◆"
         }
     ];
     const views = isManager ? [
@@ -1090,7 +1085,7 @@ function Navigation({ currentView, onViewChange, isManager, roomCode, seasonTitl
         {
             id: "selectedRewards",
             label: "Выбранные призы",
-            icon: "◆"
+            icon: "◇"
         },
         {
             id: "manager",
@@ -1099,7 +1094,7 @@ function Navigation({ currentView, onViewChange, isManager, roomCode, seasonTitl
         }
     ] : playerViews;
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("nav", {
-        className: "relative bg-gradient-to-r from-slate-950 via-purple-950 to-slate-950 border-b-4 border-purple-400/40 shadow-[0_8px_40px_rgba(168,85,247,0.5)]",
+        className: "relative border-b-4 border-purple-400/40 bg-gradient-to-r from-slate-950 via-purple-950 to-slate-950 shadow-[0_8px_40px_rgba(168,85,247,0.5)]",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "absolute inset-0 bg-gradient-to-b from-purple-500/10 via-transparent to-transparent"
@@ -1109,28 +1104,29 @@ function Navigation({ currentView, onViewChange, isManager, roomCode, seasonTitl
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "max-w-7xl mx-auto px-6 py-6 relative",
+                className: "relative mx-auto max-w-7xl px-4 py-5 sm:px-6 sm:py-6",
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "flex flex-col xl:flex-row xl:items-center justify-between gap-6",
+                    className: "flex flex-col justify-between gap-5 xl:flex-row xl:items-center",
                     children: [
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "flex items-center gap-6",
+                            className: "flex min-w-0 items-center gap-3 sm:gap-6",
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    className: "text-5xl drop-shadow-[0_0_20px_rgba(251,191,36,0.8)]",
-                                    children: "🎪"
+                                    className: "text-4xl drop-shadow-[0_0_20px_rgba(251,191,36,0.8)] sm:text-5xl",
+                                    children: "◉"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/components/Navigation.tsx",
                                     lineNumber: 39,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                    className: "min-w-0",
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
-                                            className: "text-4xl bg-gradient-to-r from-amber-300 via-yellow-200 to-amber-300 bg-clip-text text-transparent mb-1",
+                                            className: "mb-1 bg-gradient-to-r from-amber-300 via-yellow-200 to-amber-300 bg-clip-text text-2xl text-transparent sm:text-3xl lg:text-4xl",
                                             style: {
                                                 fontWeight: 900,
-                                                letterSpacing: "0.02em"
+                                                letterSpacing: 0
                                             },
                                             children: "ПОЛЕ ЧУДЕС"
                                         }, void 0, false, {
@@ -1139,7 +1135,7 @@ function Navigation({ currentView, onViewChange, isManager, roomCode, seasonTitl
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                            className: "text-sm text-purple-300 uppercase tracking-widest",
+                                            className: "text-xs uppercase tracking-widest text-purple-300 sm:text-sm",
                                             style: {
                                                 fontWeight: 600
                                             },
@@ -1168,13 +1164,13 @@ function Navigation({ currentView, onViewChange, isManager, roomCode, seasonTitl
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "flex flex-wrap gap-3 items-center",
+                            className: "flex flex-wrap items-center gap-2 sm:gap-3",
                             children: [
                                 views.map((view)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                         onClick: ()=>onViewChange(view.id),
                                         className: `
-                  px-6 py-4 rounded-xl transition-all duration-300 border-2 relative overflow-hidden
-                  ${currentView === view.id ? "bg-gradient-to-r from-purple-600 via-pink-600 to-purple-600 text-white border-purple-400 shadow-[0_0_40px_rgba(168,85,247,0.8),0_0_20px_rgba(236,72,153,0.6)] scale-105" : "bg-gradient-to-br from-slate-900 to-purple-950 text-purple-200 hover:text-white border-purple-500/30 hover:border-purple-400/60 hover:scale-105 shadow-[0_0_20px_rgba(168,85,247,0.2)]"}
+                  relative overflow-hidden rounded-xl border-2 px-4 py-3 text-sm transition-all duration-300 sm:px-6 sm:py-4 sm:text-base
+                  ${currentView === view.id ? "scale-105 border-purple-400 bg-gradient-to-r from-purple-600 via-pink-600 to-purple-600 text-white shadow-[0_0_40px_rgba(168,85,247,0.8),0_0_20px_rgba(236,72,153,0.6)]" : "border-purple-500/30 bg-gradient-to-br from-slate-900 to-purple-950 text-purple-200 shadow-[0_0_20px_rgba(168,85,247,0.2)] hover:scale-105 hover:border-purple-400/60 hover:text-white"}
                 `,
                                         children: [
                                             currentView === view.id && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1191,7 +1187,7 @@ function Navigation({ currentView, onViewChange, isManager, roomCode, seasonTitl
                                                 },
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                        className: "text-xl",
+                                                        className: "text-lg sm:text-xl",
                                                         children: view.icon
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/components/Navigation.tsx",
@@ -1213,7 +1209,7 @@ function Navigation({ currentView, onViewChange, isManager, roomCode, seasonTitl
                                     }, this)),
                                 supergameActive && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                     onClick: ()=>onViewChange("supergame"),
-                                    className: "px-6 py-4 rounded-xl border-2 border-pink-400/70 bg-gradient-to-r from-pink-600 to-cyan-600 text-white shadow-[0_0_30px_rgba(236,72,153,0.7)]",
+                                    className: "rounded-xl border-2 border-pink-400/70 bg-gradient-to-r from-pink-600 to-cyan-600 px-4 py-3 text-sm text-white shadow-[0_0_30px_rgba(236,72,153,0.7)] sm:px-6 sm:py-4 sm:text-base",
                                     style: {
                                         fontWeight: 800
                                     },
@@ -1226,7 +1222,7 @@ function Navigation({ currentView, onViewChange, isManager, roomCode, seasonTitl
                                 onLeave && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                     onClick: onLeave,
                                     disabled: busy,
-                                    className: "px-5 py-4 rounded-xl border-2 border-slate-500/40 bg-slate-950/60 text-slate-300 hover:text-white hover:border-slate-300/60 transition-all",
+                                    className: "rounded-xl border-2 border-slate-500/40 bg-slate-950/60 px-4 py-3 text-sm text-slate-300 transition-all hover:border-slate-300/60 hover:text-white sm:px-5 sm:py-4 sm:text-base",
                                     style: {
                                         fontWeight: 700
                                     },
@@ -1295,7 +1291,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist
 function LetterTile({ letter, revealed, isSpace }) {
     if (isSpace) {
         return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: "w-4 h-24"
+            className: "h-14 w-2 sm:h-20 sm:w-3 lg:h-24 lg:w-4"
         }, void 0, false, {
             fileName: "[project]/src/app/components/LetterTile.tsx",
             lineNumber: 9,
@@ -1325,8 +1321,8 @@ function LetterTile({ letter, revealed, isSpace }) {
             }, void 0, true),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: `
-        relative w-16 h-24 rounded-xl flex items-center justify-center transition-all duration-700
-        ${revealed ? 'bg-gradient-to-br from-amber-400 via-yellow-300 to-amber-500 shadow-[0_0_60px_rgba(251,191,36,0.8),0_0_30px_rgba(251,191,36,0.6),inset_0_2px_20px_rgba(255,255,255,0.3)] border-4 border-amber-200/50' : 'bg-gradient-to-br from-slate-800 via-slate-900 to-slate-800 shadow-[inset_0_2px_8px_rgba(0,0,0,0.8),0_4px_20px_rgba(0,0,0,0.5)] border-4 border-slate-700/50'}
+        relative w-9 h-14 sm:w-12 sm:h-20 lg:w-16 lg:h-24 rounded-lg sm:rounded-xl flex items-center justify-center transition-all duration-700
+        ${revealed ? 'bg-gradient-to-br from-amber-400 via-yellow-300 to-amber-500 shadow-[0_0_60px_rgba(251,191,36,0.8),0_0_30px_rgba(251,191,36,0.6),inset_0_2px_20px_rgba(255,255,255,0.3)] border-2 sm:border-4 border-amber-200/50' : 'bg-gradient-to-br from-slate-800 via-slate-900 to-slate-800 shadow-[inset_0_2px_8px_rgba(0,0,0,0.8),0_4px_20px_rgba(0,0,0,0.5)] border-2 sm:border-4 border-slate-700/50'}
       `,
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1339,11 +1335,11 @@ function LetterTile({ letter, revealed, isSpace }) {
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                         className: `
           relative transition-all duration-700 uppercase z-10
-          ${revealed ? 'text-slate-900 text-5xl scale-100 opacity-100 drop-shadow-[0_2px_4px_rgba(255,255,255,0.5)]' : 'text-transparent text-5xl scale-0 opacity-0'}
+          ${revealed ? 'text-slate-900 text-3xl sm:text-4xl lg:text-5xl scale-100 opacity-100 drop-shadow-[0_2px_4px_rgba(255,255,255,0.5)]' : 'text-transparent text-3xl sm:text-4xl lg:text-5xl scale-0 opacity-0'}
         `,
                         style: {
                             fontWeight: 900,
-                            letterSpacing: '-0.02em'
+                            letterSpacing: 0
                         },
                         children: letter
                     }, void 0, false, {
@@ -1354,7 +1350,7 @@ function LetterTile({ letter, revealed, isSpace }) {
                     !revealed && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "absolute inset-0 flex items-center justify-center",
                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "w-8 h-1 bg-slate-600 rounded-full"
+                            className: "h-1 w-5 rounded-full bg-slate-600 sm:w-8"
                         }, void 0, false, {
                             fileName: "[project]/src/app/components/LetterTile.tsx",
                             lineNumber: 42,
@@ -1405,21 +1401,21 @@ function PhraseBoard({ phrase, revealedLetters, title }) {
         className: "relative",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "absolute -top-20 left-1/4 w-1 h-20 bg-gradient-to-b from-amber-400/60 to-transparent blur-sm"
+                className: "absolute -top-12 left-1/4 h-12 w-1 bg-gradient-to-b from-amber-400/60 to-transparent blur-sm sm:-top-20 sm:h-20"
             }, void 0, false, {
                 fileName: "[project]/src/app/components/PhraseBoard.tsx",
                 lineNumber: 18,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "absolute -top-20 right-1/4 w-1 h-20 bg-gradient-to-b from-purple-400/60 to-transparent blur-sm"
+                className: "absolute -top-12 right-1/4 h-12 w-1 bg-gradient-to-b from-purple-400/60 to-transparent blur-sm sm:-top-20 sm:h-20"
             }, void 0, false, {
                 fileName: "[project]/src/app/components/PhraseBoard.tsx",
                 lineNumber: 19,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "absolute -top-24 left-1/2 -translate-x-1/2 w-2 h-24 bg-gradient-to-b from-pink-400/70 to-transparent blur-sm"
+                className: "absolute -top-14 left-1/2 h-14 w-2 -translate-x-1/2 bg-gradient-to-b from-pink-400/70 to-transparent blur-sm sm:-top-24 sm:h-24"
             }, void 0, false, {
                 fileName: "[project]/src/app/components/PhraseBoard.tsx",
                 lineNumber: 20,
@@ -1440,7 +1436,7 @@ function PhraseBoard({ phrase, revealedLetters, title }) {
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "relative bg-gradient-to-br from-slate-900 via-purple-950 to-slate-900 rounded-3xl p-12 border-4 border-purple-400/40 shadow-[0_0_80px_rgba(168,85,247,0.6),0_0_40px_rgba(236,72,153,0.4),inset_0_2px_40px_rgba(168,85,247,0.1)]",
+                className: "relative rounded-3xl border-2 border-purple-400/40 bg-gradient-to-br from-slate-900 via-purple-950 to-slate-900 p-5 shadow-[0_0_80px_rgba(168,85,247,0.6),0_0_40px_rgba(236,72,153,0.4),inset_0_2px_40px_rgba(168,85,247,0.1)] sm:border-4 sm:p-8 lg:p-12",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "absolute top-0 left-1/2 -translate-x-1/2 w-3/4 h-32 bg-gradient-to-b from-white/5 to-transparent rounded-t-3xl"
@@ -1450,7 +1446,7 @@ function PhraseBoard({ phrase, revealedLetters, title }) {
                         columnNumber: 9
                     }, this),
                     title && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "mb-10 text-center relative",
+                        className: "relative mb-6 text-center sm:mb-8 lg:mb-10",
                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                             className: "inline-block relative",
                             children: [
@@ -1462,7 +1458,7 @@ function PhraseBoard({ phrase, revealedLetters, title }) {
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                    className: "relative text-3xl bg-gradient-to-r from-amber-300 via-purple-300 to-pink-300 bg-clip-text text-transparent uppercase tracking-widest",
+                                    className: "relative bg-gradient-to-r from-amber-300 via-purple-300 to-pink-300 bg-clip-text text-xl uppercase tracking-widest text-transparent sm:text-2xl lg:text-3xl",
                                     style: {
                                         fontWeight: 800
                                     },
@@ -1484,11 +1480,11 @@ function PhraseBoard({ phrase, revealedLetters, title }) {
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "relative bg-gradient-to-br from-black/40 via-purple-950/30 to-black/40 rounded-2xl p-10 border-2 border-purple-500/20 shadow-[inset_0_4px_30px_rgba(0,0,0,0.6)]",
+                        className: "relative overflow-x-auto rounded-2xl border-2 border-purple-500/20 bg-gradient-to-br from-black/40 via-purple-950/30 to-black/40 p-4 shadow-[inset_0_4px_30px_rgba(0,0,0,0.6)] sm:p-7 lg:p-10",
                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "flex flex-col gap-6 items-center",
+                            className: "flex min-w-0 flex-col items-center gap-3 sm:gap-5 lg:gap-6",
                             children: words.map((word, wordIndex)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    className: "flex gap-3",
+                                    className: "flex max-w-full flex-wrap justify-center gap-1.5 sm:gap-2 lg:gap-3",
                                     children: word.split('').map((letter, letterIndex)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$components$2f$LetterTile$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["LetterTile"], {
                                             letter: letter,
                                             revealed: revealedLetters.has(letter)
@@ -1513,7 +1509,7 @@ function PhraseBoard({ phrase, revealedLetters, title }) {
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "mt-8 relative",
+                        className: "relative mt-6 sm:mt-8",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 className: "flex items-center justify-between mb-3",
@@ -1530,7 +1526,7 @@ function PhraseBoard({ phrase, revealedLetters, title }) {
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        className: "text-amber-300 text-xl",
+                                        className: "text-lg text-amber-300 sm:text-xl",
                                         style: {
                                             fontWeight: 700
                                         },
@@ -1586,28 +1582,28 @@ function PhraseBoard({ phrase, revealedLetters, title }) {
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "absolute -top-2 -left-2 w-20 h-20 bg-gradient-to-br from-purple-400/60 to-transparent rounded-full blur-2xl"
+                className: "absolute -top-2 -left-2 h-12 w-12 rounded-full bg-gradient-to-br from-purple-400/60 to-transparent blur-2xl sm:h-20 sm:w-20"
             }, void 0, false, {
                 fileName: "[project]/src/app/components/PhraseBoard.tsx",
                 lineNumber: 76,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "absolute -top-2 -right-2 w-20 h-20 bg-gradient-to-bl from-pink-400/60 to-transparent rounded-full blur-2xl"
+                className: "absolute -top-2 -right-2 h-12 w-12 rounded-full bg-gradient-to-bl from-pink-400/60 to-transparent blur-2xl sm:h-20 sm:w-20"
             }, void 0, false, {
                 fileName: "[project]/src/app/components/PhraseBoard.tsx",
                 lineNumber: 77,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "absolute -bottom-2 -left-2 w-20 h-20 bg-gradient-to-tr from-amber-400/60 to-transparent rounded-full blur-2xl"
+                className: "absolute -bottom-2 -left-2 h-12 w-12 rounded-full bg-gradient-to-tr from-amber-400/60 to-transparent blur-2xl sm:h-20 sm:w-20"
             }, void 0, false, {
                 fileName: "[project]/src/app/components/PhraseBoard.tsx",
                 lineNumber: 78,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "absolute -bottom-2 -right-2 w-20 h-20 bg-gradient-to-tl from-cyan-400/60 to-transparent rounded-full blur-2xl"
+                className: "absolute -bottom-2 -right-2 h-12 w-12 rounded-full bg-gradient-to-tl from-cyan-400/60 to-transparent blur-2xl sm:h-20 sm:w-20"
             }, void 0, false, {
                 fileName: "[project]/src/app/components/PhraseBoard.tsx",
                 lineNumber: 79,
@@ -1682,7 +1678,7 @@ function PlayerCard({ name, rank, points, sales, salesAmount = 0, openedLetters 
                 ]
             }, void 0, true),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: `relative rounded-3xl border-4 transition-all duration-500 group-hover:scale-[1.02] overflow-hidden ${isTopPlayer ? "bg-gradient-to-br from-slate-950 via-amber-950 to-slate-950 border-amber-400/60 shadow-[0_0_80px_rgba(251,191,36,0.6),0_0_40px_rgba(251,191,36,0.4),inset_0_2px_40px_rgba(251,191,36,0.1)]" : "bg-gradient-to-br from-slate-900 via-purple-950 to-slate-900 border-purple-500/40 shadow-[0_0_40px_rgba(168,85,247,0.3),inset_0_2px_20px_rgba(168,85,247,0.05)]"}`,
+                className: `relative overflow-hidden rounded-2xl border-2 transition-all duration-500 group-hover:scale-[1.02] sm:rounded-3xl sm:border-4 ${isTopPlayer ? "bg-gradient-to-br from-slate-950 via-amber-950 to-slate-950 border-amber-400/60 shadow-[0_0_80px_rgba(251,191,36,0.6),0_0_40px_rgba(251,191,36,0.4),inset_0_2px_40px_rgba(251,191,36,0.1)]" : "bg-gradient-to-br from-slate-900 via-purple-950 to-slate-900 border-purple-500/40 shadow-[0_0_40px_rgba(168,85,247,0.3),inset_0_2px_20px_rgba(168,85,247,0.05)]"}`,
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: `absolute inset-0 bg-gradient-to-br ${isTopPlayer ? "from-amber-400/10 via-transparent to-purple-500/10" : "from-purple-500/10 via-transparent to-cyan-500/10"} opacity-50`
@@ -1699,10 +1695,10 @@ function PlayerCard({ name, rank, points, sales, salesAmount = 0, openedLetters 
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "relative p-8",
+                        className: "relative p-5 sm:p-6 lg:p-8",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: `absolute -top-4 -right-4 w-20 h-20 bg-gradient-to-br ${rankStyle.bg} rounded-full flex items-center justify-center border-4 ${rankStyle.border} z-10`,
+                                className: `absolute -right-2 -top-2 z-10 flex h-14 w-14 items-center justify-center rounded-full border-2 bg-gradient-to-br ${rankStyle.bg} ${rankStyle.border} sm:-right-4 sm:-top-4 sm:h-16 sm:w-16 sm:border-4 lg:h-20 lg:w-20`,
                                 style: {
                                     boxShadow: `0 0 40px ${rankStyle.glow}, 0 0 20px ${rankStyle.glow}, inset 0 2px 10px rgba(255,255,255,0.3)`
                                 },
@@ -1715,7 +1711,7 @@ function PlayerCard({ name, rank, points, sales, salesAmount = 0, openedLetters 
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        className: "relative text-2xl drop-shadow-[0_2px_4px_rgba(0,0,0,0.4)]",
+                                        className: "relative text-lg drop-shadow-[0_2px_4px_rgba(0,0,0,0.4)] sm:text-xl lg:text-2xl",
                                         style: {
                                             fontWeight: 900
                                         },
@@ -1732,10 +1728,10 @@ function PlayerCard({ name, rank, points, sales, salesAmount = 0, openedLetters 
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "mb-6",
+                                className: "mb-5 pr-10 sm:mb-6 sm:pr-12",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                        className: `text-2xl mb-2 ${isTopPlayer ? "bg-gradient-to-r from-amber-200 via-yellow-100 to-amber-200 bg-clip-text text-transparent" : "text-white"}`,
+                                        className: `mb-2 text-xl sm:text-2xl ${isTopPlayer ? "bg-gradient-to-r from-amber-200 via-yellow-100 to-amber-200 bg-clip-text text-transparent" : "text-white"}`,
                                         style: {
                                             fontWeight: 800
                                         },
@@ -1779,7 +1775,7 @@ function PlayerCard({ name, rank, points, sales, salesAmount = 0, openedLetters 
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: `mb-6 p-6 rounded-2xl border-2 ${isTopPlayer ? "bg-gradient-to-br from-amber-500/20 to-yellow-600/20 border-amber-400/40" : "bg-gradient-to-br from-purple-500/20 to-indigo-600/20 border-purple-400/40"}`,
+                                className: `mb-5 rounded-2xl border-2 p-4 sm:mb-6 sm:p-5 lg:p-6 ${isTopPlayer ? "bg-gradient-to-br from-amber-500/20 to-yellow-600/20 border-amber-400/40" : "bg-gradient-to-br from-purple-500/20 to-indigo-600/20 border-purple-400/40"}`,
                                 style: {
                                     boxShadow: isTopPlayer ? "0 0 30px rgba(251,191,36,0.3), inset 0 2px 20px rgba(251,191,36,0.1)" : "0 0 20px rgba(168,85,247,0.2), inset 0 2px 20px rgba(168,85,247,0.05)"
                                 },
@@ -1796,7 +1792,7 @@ function PlayerCard({ name, rank, points, sales, salesAmount = 0, openedLetters 
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: `text-6xl ${isTopPlayer ? "bg-gradient-to-r from-amber-200 via-yellow-100 to-amber-200 bg-clip-text text-transparent" : "text-purple-200"}`,
+                                        className: `text-4xl sm:text-5xl lg:text-6xl ${isTopPlayer ? "bg-gradient-to-r from-amber-200 via-yellow-100 to-amber-200 bg-clip-text text-transparent" : "text-purple-200"}`,
                                         style: {
                                             fontWeight: 900
                                         },
@@ -1813,13 +1809,13 @@ function PlayerCard({ name, rank, points, sales, salesAmount = 0, openedLetters 
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "grid grid-cols-2 gap-4",
+                                className: "grid grid-cols-2 gap-3 sm:gap-4",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "bg-gradient-to-br from-cyan-500/20 to-blue-600/20 rounded-xl p-4 border-2 border-cyan-400/40 shadow-[0_0_20px_rgba(34,211,238,0.2),inset_0_2px_10px_rgba(34,211,238,0.1)]",
+                                        className: "rounded-xl border-2 border-cyan-400/40 bg-gradient-to-br from-cyan-500/20 to-blue-600/20 p-3 shadow-[0_0_20px_rgba(34,211,238,0.2),inset_0_2px_10px_rgba(34,211,238,0.1)] sm:p-4",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "text-4xl text-cyan-300 mb-2",
+                                                className: "mb-2 text-3xl text-cyan-300 sm:text-4xl",
                                                 style: {
                                                     fontWeight: 800
                                                 },
@@ -1858,10 +1854,10 @@ function PlayerCard({ name, rank, points, sales, salesAmount = 0, openedLetters 
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "bg-gradient-to-br from-pink-500/20 to-rose-600/20 rounded-xl p-4 border-2 border-pink-400/40 shadow-[0_0_20px_rgba(236,72,153,0.2),inset_0_2px_10px_rgba(236,72,153,0.1)]",
+                                        className: "rounded-xl border-2 border-pink-400/40 bg-gradient-to-br from-pink-500/20 to-rose-600/20 p-3 shadow-[0_0_20px_rgba(236,72,153,0.2),inset_0_2px_10px_rgba(236,72,153,0.1)] sm:p-4",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "text-4xl text-pink-300 mb-2",
+                                                className: "mb-2 text-3xl text-pink-300 sm:text-4xl",
                                                 style: {
                                                     fontWeight: 800
                                                 },
@@ -1987,7 +1983,7 @@ function StatCard({ title, value, subtitle, icon, color = 'purple' }) {
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: `
-        relative p-7 rounded-2xl border-3 bg-gradient-to-br ${style.bg} ${style.border}
+        relative rounded-2xl border-2 bg-gradient-to-br ${style.bg} ${style.border} p-5 sm:border-3 sm:p-6 lg:p-7
         hover:scale-105 transition-all duration-300 overflow-hidden
       `,
                 style: {
@@ -2005,7 +2001,7 @@ function StatCard({ title, value, subtitle, icon, color = 'purple' }) {
                         className: "relative",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "flex items-start justify-between mb-5",
+                                className: "mb-4 flex items-start justify-between sm:mb-5",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                         className: "text-xs text-gray-300 uppercase tracking-widest pr-2 leading-relaxed",
@@ -2019,7 +2015,7 @@ function StatCard({ title, value, subtitle, icon, color = 'purple' }) {
                                         columnNumber: 13
                                     }, this),
                                     icon && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: `w-12 h-12 rounded-xl bg-gradient-to-br ${style.iconBg} flex items-center justify-center border-2 border-white/20 flex-shrink-0 relative overflow-hidden`,
+                                        className: `relative flex h-10 w-10 flex-shrink-0 items-center justify-center overflow-hidden rounded-xl border-2 border-white/20 bg-gradient-to-br ${style.iconBg} sm:h-12 sm:w-12`,
                                         style: {
                                             boxShadow: '0 0 20px rgba(255,255,255,0.1)'
                                         },
@@ -2032,7 +2028,7 @@ function StatCard({ title, value, subtitle, icon, color = 'purple' }) {
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                className: "relative text-2xl drop-shadow-lg",
+                                                className: "relative text-xl drop-shadow-lg sm:text-2xl",
                                                 children: icon
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/components/StatCard.tsx",
@@ -2052,10 +2048,10 @@ function StatCard({ title, value, subtitle, icon, color = 'purple' }) {
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: `text-5xl mb-3 bg-gradient-to-r ${style.text} bg-clip-text text-transparent`,
+                                className: `mb-3 bg-gradient-to-r ${style.text} bg-clip-text text-3xl text-transparent sm:text-4xl lg:text-5xl`,
                                 style: {
                                     fontWeight: 900,
-                                    letterSpacing: '-0.02em'
+                                    letterSpacing: 0
                                 },
                                 children: value
                             }, void 0, false, {
@@ -2127,8 +2123,8 @@ var _s = __turbopack_context__.k.signature();
 ;
 ;
 ;
-const inputClass = "w-full px-4 py-3 bg-indigo-950/60 border-2 border-purple-400/30 rounded-xl text-white placeholder:text-purple-300/40 focus:ring-2 focus:ring-purple-400 focus:outline-none";
-const panelClass = "bg-gradient-to-br from-indigo-900/40 to-purple-900/40 rounded-2xl p-7 border-2 border-purple-400/30 shadow-[0_0_20px_rgba(168,85,247,0.2)]";
+const inputClass = "w-full min-w-0 rounded-xl border-2 border-purple-400/30 bg-indigo-950/60 px-4 py-3 text-white placeholder:text-purple-300/40 focus:outline-none focus:ring-2 focus:ring-purple-400";
+const panelClass = "rounded-2xl border-2 border-purple-400/30 bg-gradient-to-br from-indigo-900/40 to-purple-900/40 p-5 shadow-[0_0_20px_rgba(168,85,247,0.2)] sm:p-7";
 function GameClient({ initialSnapshot }) {
     _s();
     const [snapshot, setSnapshot] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(initialSnapshot);
@@ -2458,10 +2454,10 @@ function GameClient({ initialSnapshot }) {
     if (!snapshot) {
         return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Shell, {
             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "max-w-6xl mx-auto px-6 py-16",
+                className: "mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-16",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "text-center mb-12 relative",
+                        className: "relative mb-10 text-center sm:mb-12",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 className: "absolute inset-0 bg-gradient-to-r from-transparent via-amber-500/20 to-transparent blur-3xl"
@@ -2471,7 +2467,7 @@ function GameClient({ initialSnapshot }) {
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "relative text-6xl mb-5 drop-shadow-[0_0_30px_rgba(251,191,36,0.8)]",
+                                className: "relative mb-4 text-5xl drop-shadow-[0_0_30px_rgba(251,191,36,0.8)] sm:mb-5 sm:text-6xl",
                                 children: "★"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/GameClient.tsx",
@@ -2479,7 +2475,7 @@ function GameClient({ initialSnapshot }) {
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
-                                className: "relative text-7xl bg-gradient-to-r from-amber-200 via-yellow-100 to-amber-200 bg-clip-text text-transparent mb-4 uppercase tracking-wide",
+                                className: "relative mb-4 bg-gradient-to-r from-amber-200 via-yellow-100 to-amber-200 bg-clip-text text-4xl uppercase tracking-wide text-transparent sm:text-6xl lg:text-7xl",
                                 style: {
                                     fontWeight: 900
                                 },
@@ -2490,7 +2486,7 @@ function GameClient({ initialSnapshot }) {
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                className: "relative max-w-3xl mx-auto text-purple-200 text-xl leading-relaxed",
+                                className: "relative mx-auto max-w-3xl text-base leading-relaxed text-purple-200 sm:text-xl",
                                 style: {
                                     fontWeight: 700
                                 },
@@ -2507,7 +2503,7 @@ function GameClient({ initialSnapshot }) {
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "grid lg:grid-cols-[0.9fr_1.1fr] gap-8 items-start",
+                        className: "grid items-start gap-6 lg:grid-cols-[0.9fr_1.1fr] lg:gap-8",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 className: "relative",
@@ -2520,10 +2516,10 @@ function GameClient({ initialSnapshot }) {
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "relative bg-gradient-to-br from-slate-900 via-purple-950 to-slate-900 rounded-3xl p-10 border-4 border-purple-400/40 shadow-[0_0_80px_rgba(168,85,247,0.45),inset_0_2px_40px_rgba(168,85,247,0.1)]",
+                                        className: "relative rounded-3xl border-2 border-purple-400/40 bg-gradient-to-br from-slate-900 via-purple-950 to-slate-900 p-5 shadow-[0_0_80px_rgba(168,85,247,0.45),inset_0_2px_40px_rgba(168,85,247,0.1)] sm:border-4 sm:p-8 lg:p-10",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "grid grid-cols-3 gap-3 mb-8",
+                                                className: "mb-6 grid grid-cols-1 gap-2 sm:mb-8 sm:grid-cols-3 sm:gap-3",
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                                         onClick: ()=>setMode("create"),
@@ -2638,7 +2634,7 @@ function GameClient({ initialSnapshot }) {
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                                         disabled: busy,
-                                                        className: "w-full px-8 py-5 bg-gradient-to-r from-purple-600 via-pink-600 to-purple-600 text-white rounded-xl border-2 border-purple-400/60 shadow-[0_0_40px_rgba(168,85,247,0.55)] hover:scale-105 transition-all disabled:opacity-50",
+                                                        className: "w-full rounded-xl border-2 border-purple-400/60 bg-gradient-to-r from-purple-600 via-pink-600 to-purple-600 px-6 py-4 text-white shadow-[0_0_40px_rgba(168,85,247,0.55)] transition-all hover:scale-105 disabled:opacity-50 sm:px-8 sm:py-5",
                                                         style: {
                                                             fontWeight: 800
                                                         },
@@ -2751,9 +2747,9 @@ function GameClient({ initialSnapshot }) {
                 columnNumber: 7
             }, this),
             celebrating && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "fixed inset-x-0 top-28 z-50 pointer-events-none flex justify-center",
+                className: "pointer-events-none fixed inset-x-0 top-24 z-50 flex justify-center px-4 sm:top-28",
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "rounded-2xl border-2 border-amber-300/70 bg-gradient-to-r from-purple-900 via-pink-900 to-amber-800 px-8 py-5 text-amber-100 text-2xl shadow-[0_0_70px_rgba(251,191,36,0.65)]",
+                    className: "rounded-2xl border-2 border-amber-300/70 bg-gradient-to-r from-purple-900 via-pink-900 to-amber-800 px-5 py-4 text-xl text-amber-100 shadow-[0_0_70px_rgba(251,191,36,0.65)] sm:px-8 sm:py-5 sm:text-2xl",
                     style: {
                         fontWeight: 900
                     },
@@ -2777,7 +2773,7 @@ function GameClient({ initialSnapshot }) {
                 columnNumber: 20
             }, this),
             message && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "max-w-7xl mx-auto px-6 pt-6",
+                className: "mx-auto max-w-7xl px-4 pt-5 sm:px-6 sm:pt-6",
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                     className: "rounded-xl border border-amber-400/40 bg-amber-500/10 px-5 py-3 text-amber-200 shadow-[0_0_25px_rgba(251,191,36,0.25)]",
                     children: message
@@ -2801,10 +2797,10 @@ function GameClient({ initialSnapshot }) {
                 columnNumber: 44
             }, this),
             currentView === "dashboard" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "max-w-7xl mx-auto px-6 py-12",
+                className: "mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-12",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "grid md:grid-cols-3 gap-6 mb-12",
+                        className: "mb-8 grid gap-4 sm:grid-cols-2 sm:gap-6 lg:mb-12 lg:grid-cols-3",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$components$2f$StatCard$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["StatCard"], {
                                 title: isManager ? "Игроков в комнате" : "Мои очки",
@@ -2846,13 +2842,13 @@ function GameClient({ initialSnapshot }) {
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "grid lg:grid-cols-3 gap-8 mb-8",
+                        className: "mb-8 grid gap-6 lg:grid-cols-3 lg:gap-8",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 className: "lg:col-span-2",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "mb-5 rounded-3xl border-2 border-amber-300/35 bg-gradient-to-br from-amber-500/15 via-purple-900/35 to-pink-500/15 p-6 shadow-[0_0_40px_rgba(251,191,36,0.18)]",
+                                        className: "mb-5 rounded-3xl border-2 border-amber-300/35 bg-gradient-to-br from-amber-500/15 via-purple-900/35 to-pink-500/15 p-4 shadow-[0_0_40px_rgba(251,191,36,0.18)] sm:p-6",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                 className: "text-amber-200 text-sm uppercase tracking-widest mb-2",
@@ -2866,7 +2862,7 @@ function GameClient({ initialSnapshot }) {
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                className: "text-2xl text-white leading-snug",
+                                                className: "text-lg leading-snug text-white sm:text-2xl",
                                                 style: {
                                                     fontWeight: 800
                                                 },
@@ -2880,7 +2876,7 @@ function GameClient({ initialSnapshot }) {
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/GameClient.tsx",
                                         lineNumber: 479,
-                                        columnNumber: 15
+                                        columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$components$2f$PhraseBoard$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["PhraseBoard"], {
                                         phrase: snapshot.phrase?.text || "ОТВЕТ НЕ ЗАДАН",
@@ -2892,7 +2888,7 @@ function GameClient({ initialSnapshot }) {
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "mt-4 rounded-2xl border border-purple-400/30 bg-purple-950/35 px-5 py-4 text-purple-100 flex items-center justify-between gap-4",
+                                        className: "mt-4 flex flex-col gap-2 rounded-2xl border border-purple-400/30 bg-purple-950/35 px-4 py-4 text-purple-100 sm:flex-row sm:items-center sm:justify-between sm:gap-4 sm:px-5",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                 className: "uppercase tracking-widest text-sm text-purple-300",
@@ -2906,7 +2902,7 @@ function GameClient({ initialSnapshot }) {
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                className: `text-2xl ${phraseTimer.expired ? "text-rose-300" : "text-amber-200"}`,
+                                                className: `text-xl sm:text-2xl ${phraseTimer.expired ? "text-rose-300" : "text-amber-200"}`,
                                                 style: {
                                                     fontWeight: 900
                                                 },
@@ -2942,7 +2938,7 @@ function GameClient({ initialSnapshot }) {
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "grid lg:grid-cols-[640px_1fr] gap-8 items-start",
+                        className: "grid items-start gap-6 lg:grid-cols-[minmax(0,640px)_1fr] lg:gap-8",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 className: panelClass,
@@ -2972,7 +2968,7 @@ function GameClient({ initialSnapshot }) {
                                             !spinning && !wheelResult && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                                 disabled: busy || availableSpins < 1 || Boolean(isManager),
                                                 onClick: handleSpin,
-                                                className: "px-10 py-5 bg-gradient-to-r from-purple-600 via-pink-600 to-purple-600 text-white text-xl rounded-2xl border-4 border-purple-400/60 hover:scale-105 transition-all disabled:opacity-40",
+                                                className: "rounded-2xl border-2 border-purple-400/60 bg-gradient-to-r from-purple-600 via-pink-600 to-purple-600 px-6 py-4 text-base text-white transition-all hover:scale-105 disabled:opacity-40 sm:border-4 sm:px-10 sm:py-5 sm:text-xl",
                                                 style: {
                                                     fontWeight: 800,
                                                     boxShadow: "0 0 45px rgba(168,85,247,0.7)"
@@ -3026,7 +3022,7 @@ function GameClient({ initialSnapshot }) {
                                                                 columnNumber: 23
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                className: "text-5xl bg-gradient-to-r from-amber-200 via-yellow-100 to-amber-200 bg-clip-text text-transparent",
+                                                                className: "bg-gradient-to-r from-amber-200 via-yellow-100 to-amber-200 bg-clip-text text-4xl text-transparent sm:text-5xl",
                                                                 style: {
                                                                     fontWeight: 900
                                                                 },
@@ -3040,7 +3036,7 @@ function GameClient({ initialSnapshot }) {
                                                                 className: "mt-4",
                                                                 children: [
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                        className: "text-6xl bg-gradient-to-r from-yellow-200 via-amber-100 to-yellow-300 bg-clip-text text-transparent",
+                                                                        className: "bg-gradient-to-r from-yellow-200 via-amber-100 to-yellow-300 bg-clip-text text-5xl text-transparent sm:text-6xl",
                                                                         style: {
                                                                             fontWeight: 900
                                                                         },
@@ -3098,7 +3094,7 @@ function GameClient({ initialSnapshot }) {
                                                         columnNumber: 21
                                                     }, this),
                                                     wheelResult.kind === "POINTS" || wheelResult.kind === "MULTIPLIER" ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "max-w-md mx-auto space-y-5",
+                                                        className: "mx-auto max-w-md space-y-5",
                                                         children: [
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                                 className: "text-purple-200",
@@ -3134,7 +3130,7 @@ function GameClient({ initialSnapshot }) {
                                                                 columnNumber: 27
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                className: "grid grid-cols-[96px_1fr] gap-3",
+                                                                className: "grid grid-cols-1 gap-3 sm:grid-cols-[96px_1fr]",
                                                                 children: [
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
                                                                         value: forms.selectedLetter,
@@ -3149,7 +3145,7 @@ function GameClient({ initialSnapshot }) {
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                                                         disabled: busy || !forms.selectedLetter.trim(),
                                                                         onClick: handleLetterGuess,
-                                                                        className: "px-6 py-4 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-xl disabled:opacity-40",
+                                                                        className: "rounded-xl bg-gradient-to-r from-purple-600 to-pink-600 px-6 py-4 text-white disabled:opacity-40",
                                                                         style: {
                                                                             fontWeight: 800
                                                                         },
@@ -3259,7 +3255,7 @@ function GameClient({ initialSnapshot }) {
                                         className: "space-y-4",
                                         children: [
                                             snapshot.players.slice(0, 5).map((player)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                    className: "flex items-center justify-between rounded-xl border border-purple-400/30 bg-slate-950/50 p-4",
+                                                    className: "flex flex-col gap-3 rounded-xl border border-purple-400/30 bg-slate-950/50 p-4 sm:flex-row sm:items-center sm:justify-between",
                                                     children: [
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                             children: [
@@ -3300,7 +3296,7 @@ function GameClient({ initialSnapshot }) {
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                            className: "text-3xl text-amber-200",
+                                                            className: "text-2xl text-amber-200 sm:text-3xl",
                                                             style: {
                                                                 fontWeight: 900
                                                             },
@@ -3557,7 +3553,7 @@ function LoginInfoCard({ title, accent, text, icon, color }) {
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: `relative rounded-3xl border-2 bg-gradient-to-br ${styles.shell} p-6`,
+                className: `relative rounded-3xl border-2 bg-gradient-to-br ${styles.shell} p-5 sm:p-6`,
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "absolute inset-x-0 top-0 h-1/2 bg-gradient-to-b from-white/7 to-transparent"
@@ -3567,10 +3563,10 @@ function LoginInfoCard({ title, accent, text, icon, color }) {
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "relative flex items-start gap-5",
+                        className: "relative flex items-start gap-4 sm:gap-5",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: `flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br ${styles.badge} border-2 border-white/20 text-3xl shadow-[0_0_25px_rgba(255,255,255,0.15)]`,
+                                className: `flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br ${styles.badge} border-2 border-white/20 text-2xl shadow-[0_0_25px_rgba(255,255,255,0.15)] sm:h-14 sm:w-14 sm:text-3xl`,
                                 children: icon
                             }, void 0, false, {
                                 fileName: "[project]/src/app/GameClient.tsx",
@@ -3591,7 +3587,7 @@ function LoginInfoCard({ title, accent, text, icon, color }) {
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: `text-3xl bg-gradient-to-r ${styles.text} bg-clip-text text-transparent mb-3`,
+                                        className: `mb-3 bg-gradient-to-r ${styles.text} bg-clip-text text-2xl text-transparent sm:text-3xl`,
                                         style: {
                                             fontWeight: 900
                                         },
@@ -3641,10 +3637,10 @@ function tabClass(active) {
 function Leaderboard({ snapshot }) {
     const players = snapshot.players;
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        className: "max-w-7xl mx-auto px-6 py-16",
+        className: "mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-16",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "text-center mb-16 relative",
+                className: "relative mb-10 text-center sm:mb-16",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "absolute inset-0 bg-gradient-to-r from-transparent via-amber-500/20 to-transparent blur-3xl"
@@ -3657,7 +3653,7 @@ function Leaderboard({ snapshot }) {
                         className: "relative inline-block",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "text-7xl mb-6 drop-shadow-[0_0_30px_rgba(251,191,36,0.8)]",
+                                className: "mb-4 text-5xl drop-shadow-[0_0_30px_rgba(251,191,36,0.8)] sm:mb-6 sm:text-7xl",
                                 children: "♛"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/GameClient.tsx",
@@ -3665,7 +3661,7 @@ function Leaderboard({ snapshot }) {
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-                                className: "text-7xl bg-gradient-to-r from-amber-200 via-yellow-100 to-amber-200 bg-clip-text text-transparent mb-4 uppercase tracking-wide",
+                                className: "mb-4 bg-gradient-to-r from-amber-200 via-yellow-100 to-amber-200 bg-clip-text text-4xl uppercase tracking-wide text-transparent sm:text-6xl lg:text-7xl",
                                 style: {
                                     fontWeight: 900
                                 },
@@ -3689,7 +3685,7 @@ function Leaderboard({ snapshot }) {
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                        className: "relative text-purple-300 text-2xl mt-6 uppercase tracking-widest",
+                        className: "relative mt-5 text-lg uppercase tracking-widest text-purple-300 sm:mt-6 sm:text-2xl",
                         style: {
                             fontWeight: 600
                         },
@@ -3706,7 +3702,7 @@ function Leaderboard({ snapshot }) {
                 columnNumber: 7
             }, this),
             players.length >= 3 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "grid lg:grid-cols-3 gap-8 mb-12",
+                className: "mb-10 grid gap-8 lg:mb-12 lg:grid-cols-3",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "lg:pt-12",
@@ -3726,7 +3722,7 @@ function Leaderboard({ snapshot }) {
                         className: "relative",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "absolute -top-8 left-1/2 -translate-x-1/2 px-6 py-3 bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-400 rounded-full border-3 border-amber-200 shadow-[0_0_40px_rgba(251,191,36,0.8)] z-10",
+                                className: "absolute -top-6 left-1/2 z-10 -translate-x-1/2 rounded-full border-2 border-amber-200 bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-400 px-4 py-2 shadow-[0_0_40px_rgba(251,191,36,0.8)] sm:-top-8 sm:border-3 sm:px-6 sm:py-3",
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                     className: "text-slate-900 uppercase tracking-wider",
                                     style: {
@@ -3778,7 +3774,7 @@ function Leaderboard({ snapshot }) {
                 columnNumber: 9
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "grid md:grid-cols-2 gap-8",
+                className: "grid gap-6 md:grid-cols-2 lg:gap-8",
                 children: (players.length >= 3 ? players.slice(3) : players).map((player)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$components$2f$PlayerCard$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["PlayerCard"], {
                         ...player
                     }, player.id, false, {
@@ -3801,10 +3797,10 @@ function Leaderboard({ snapshot }) {
 _c5 = Leaderboard;
 function Rewards({ snapshot, playerPoints, rewardRubUsed, rewardLimit, onClaim, onDelete, busy, isManager }) {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        className: "max-w-7xl mx-auto px-6 py-12",
+        className: "mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-12",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "text-center mb-12 relative",
+                className: "relative mb-10 text-center sm:mb-12",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "absolute inset-0 bg-gradient-to-r from-transparent via-amber-500/15 to-transparent blur-3xl"
@@ -3814,7 +3810,7 @@ function Rewards({ snapshot, playerPoints, rewardRubUsed, rewardLimit, onClaim, 
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "relative text-7xl mb-4 drop-shadow-[0_0_30px_rgba(251,191,36,0.8)]",
+                        className: "relative mb-4 text-5xl drop-shadow-[0_0_30px_rgba(251,191,36,0.8)] sm:text-7xl",
                         children: "◆"
                     }, void 0, false, {
                         fileName: "[project]/src/app/GameClient.tsx",
@@ -3822,7 +3818,7 @@ function Rewards({ snapshot, playerPoints, rewardRubUsed, rewardLimit, onClaim, 
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-                        className: "relative text-7xl bg-gradient-to-r from-amber-200 via-yellow-100 to-amber-200 bg-clip-text text-transparent mb-4 uppercase tracking-wide",
+                        className: "relative mb-4 bg-gradient-to-r from-amber-200 via-yellow-100 to-amber-200 bg-clip-text text-4xl uppercase tracking-wide text-transparent sm:text-6xl lg:text-7xl",
                         style: {
                             fontWeight: 900
                         },
@@ -3833,7 +3829,7 @@ function Rewards({ snapshot, playerPoints, rewardRubUsed, rewardLimit, onClaim, 
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                        className: "relative text-purple-300 text-xl mt-5 uppercase tracking-widest",
+                        className: "relative mt-5 text-base uppercase tracking-widest text-purple-300 sm:text-xl",
                         style: {
                             fontWeight: 600
                         },
@@ -3850,7 +3846,7 @@ function Rewards({ snapshot, playerPoints, rewardRubUsed, rewardLimit, onClaim, 
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "grid md:grid-cols-3 gap-6 mb-10",
+                className: "mb-8 grid gap-4 sm:grid-cols-2 sm:gap-6 lg:mb-10 lg:grid-cols-3",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$components$2f$StatCard$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["StatCard"], {
                         title: isManager ? "Режим руководителя" : "Мои очки",
@@ -3906,12 +3902,12 @@ function Rewards({ snapshot, playerPoints, rewardRubUsed, rewardLimit, onClaim, 
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "grid md:grid-cols-2 gap-4",
+                        className: "grid gap-4 md:grid-cols-2",
                         children: snapshot.claims.map((claim)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: `rounded-2xl border p-5 ${claim.issuedAt ? "border-emerald-300/35 bg-emerald-500/10" : "border-amber-300/35 bg-amber-500/10"}`,
+                                className: `rounded-2xl border p-4 sm:p-5 ${claim.issuedAt ? "border-emerald-300/35 bg-emerald-500/10" : "border-amber-300/35 bg-amber-500/10"}`,
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "flex items-start justify-between gap-3",
+                                        className: "flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                 className: "text-amber-100 text-lg",
@@ -3980,7 +3976,7 @@ function Rewards({ snapshot, playerPoints, rewardRubUsed, rewardLimit, onClaim, 
                 columnNumber: 9
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "grid lg:grid-cols-3 gap-7",
+                className: "grid gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-7",
                 children: snapshot.rewards.map((reward, index)=>{
                     const pendingClaim = snapshot.claims.some((claim)=>claim.rewardId === reward.id && !claim.issuedAt);
                     const issuedCount = snapshot.claims.filter((claim)=>claim.rewardId === reward.id && claim.issuedAt).length;
@@ -4011,13 +4007,13 @@ function Rewards({ snapshot, playerPoints, rewardRubUsed, rewardLimit, onClaim, 
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "relative p-7",
+                                        className: "relative p-5 sm:p-7",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "flex items-start justify-between mb-5",
+                                                className: "mb-5 flex items-start justify-between gap-3",
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "w-20 h-20 rounded-2xl flex items-center justify-center text-4xl bg-slate-950/60 border-2 border-white/20",
+                                                        className: "flex h-14 w-14 items-center justify-center rounded-2xl border-2 border-white/20 bg-slate-950/60 text-3xl sm:h-20 sm:w-20 sm:text-4xl",
                                                         children: "◆"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/GameClient.tsx",
@@ -4025,7 +4021,7 @@ function Rewards({ snapshot, playerPoints, rewardRubUsed, rewardLimit, onClaim, 
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "px-3 py-2 rounded-xl border bg-amber-500/15 border-amber-400/40 text-amber-300",
+                                                        className: "rounded-xl border border-amber-400/40 bg-amber-500/15 px-3 py-2 text-amber-300",
                                                         children: [
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                                 className: "text-xs uppercase tracking-wide mb-0.5",
@@ -4252,10 +4248,10 @@ function SelectedRewards({ snapshot, busy, onIssue }) {
     const pendingCount = snapshot.selectedRewardClaims.filter((claim)=>!claim.issuedAt).length;
     const issuedCount = snapshot.selectedRewardClaims.length - pendingCount;
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        className: "max-w-7xl mx-auto px-6 py-12",
+        className: "mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-12",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "text-center mb-12 relative",
+                className: "relative mb-10 text-center sm:mb-12",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "absolute inset-0 bg-gradient-to-r from-transparent via-cyan-500/15 to-transparent blur-3xl"
@@ -4265,7 +4261,7 @@ function SelectedRewards({ snapshot, busy, onIssue }) {
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "relative text-7xl mb-4 drop-shadow-[0_0_30px_rgba(34,211,238,0.8)]",
+                        className: "relative mb-4 text-5xl drop-shadow-[0_0_30px_rgba(34,211,238,0.8)] sm:text-7xl",
                         children: "◆"
                     }, void 0, false, {
                         fileName: "[project]/src/app/GameClient.tsx",
@@ -4273,7 +4269,7 @@ function SelectedRewards({ snapshot, busy, onIssue }) {
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-                        className: "relative text-6xl bg-gradient-to-r from-cyan-200 via-purple-100 to-amber-200 bg-clip-text text-transparent mb-4 uppercase tracking-wide",
+                        className: "relative mb-4 bg-gradient-to-r from-cyan-200 via-purple-100 to-amber-200 bg-clip-text text-4xl uppercase tracking-wide text-transparent sm:text-6xl",
                         style: {
                             fontWeight: 900
                         },
@@ -4284,7 +4280,7 @@ function SelectedRewards({ snapshot, busy, onIssue }) {
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                        className: "relative text-purple-300 text-xl mt-5 uppercase tracking-widest",
+                        className: "relative mt-5 text-base uppercase tracking-widest text-purple-300 sm:text-xl",
                         style: {
                             fontWeight: 600
                         },
@@ -4301,7 +4297,7 @@ function SelectedRewards({ snapshot, busy, onIssue }) {
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "grid md:grid-cols-3 gap-6 mb-10",
+                className: "mb-8 grid gap-4 sm:grid-cols-2 sm:gap-6 lg:mb-10 lg:grid-cols-3",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$components$2f$StatCard$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["StatCard"], {
                         title: "Ожидают выдачи",
@@ -4343,9 +4339,9 @@ function SelectedRewards({ snapshot, busy, onIssue }) {
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "grid lg:grid-cols-2 gap-6",
+                className: "grid gap-5 lg:grid-cols-2 lg:gap-6",
                 children: snapshot.selectedRewardClaims.map((claim)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: `relative overflow-hidden rounded-3xl border-2 p-6 ${claim.issuedAt ? "border-emerald-300/35 bg-emerald-500/10" : "border-amber-300/45 bg-gradient-to-br from-slate-950 via-purple-950 to-slate-950 shadow-[0_0_40px_rgba(251,191,36,0.2)]"}`,
+                        className: `relative overflow-hidden rounded-3xl border-2 p-4 sm:p-6 ${claim.issuedAt ? "border-emerald-300/35 bg-emerald-500/10" : "border-amber-300/45 bg-gradient-to-br from-slate-950 via-purple-950 to-slate-950 shadow-[0_0_40px_rgba(251,191,36,0.2)]"}`,
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 className: "absolute inset-x-0 top-0 h-1/3 bg-gradient-to-b from-white/8 to-transparent"
@@ -4358,7 +4354,7 @@ function SelectedRewards({ snapshot, busy, onIssue }) {
                                 className: "relative flex flex-col gap-5",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "flex items-start justify-between gap-4",
+                                        className: "flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between sm:gap-4",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                 children: [
@@ -4554,10 +4550,10 @@ _c7 = SelectedRewards;
 function ManagerPanel({ snapshot, forms, setField, busy, onAction }) {
     const playerId = forms.playerId || snapshot.players[0]?.id || "";
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        className: "max-w-6xl mx-auto px-6 py-12",
+        className: "mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-12",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-                className: "text-4xl bg-gradient-to-r from-purple-300 to-pink-300 bg-clip-text text-transparent mb-8 uppercase tracking-wide",
+                className: "mb-6 bg-gradient-to-r from-purple-300 to-pink-300 bg-clip-text text-3xl uppercase tracking-wide text-transparent sm:mb-8 sm:text-4xl",
                 style: {
                     fontWeight: 800
                 },
@@ -4568,7 +4564,7 @@ function ManagerPanel({ snapshot, forms, setField, busy, onAction }) {
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "grid lg:grid-cols-2 gap-6 mb-6",
+                className: "mb-6 grid gap-5 lg:grid-cols-2 lg:gap-6",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: panelClass,
@@ -4588,7 +4584,7 @@ function ManagerPanel({ snapshot, forms, setField, busy, onAction }) {
                                 className: "space-y-4",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "grid grid-cols-[1fr_150px] gap-3",
+                                        className: "grid grid-cols-1 gap-3 sm:grid-cols-[1fr_150px]",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Field, {
                                                 label: "Новый игрок",
@@ -4605,7 +4601,7 @@ function ManagerPanel({ snapshot, forms, setField, busy, onAction }) {
                                                         action: "createPlayer",
                                                         playerName: forms.newPlayerName
                                                     }),
-                                                className: "mt-8 rounded-xl bg-gradient-to-r from-amber-600 to-yellow-600 text-white disabled:opacity-40",
+                                                className: "rounded-xl bg-gradient-to-r from-amber-600 to-yellow-600 px-4 py-4 text-white disabled:opacity-40 sm:mt-8",
                                                 style: {
                                                     fontWeight: 800
                                                 },
@@ -4615,7 +4611,7 @@ function ManagerPanel({ snapshot, forms, setField, busy, onAction }) {
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/GameClient.tsx",
                                                     lineNumber: 922,
-                                                    columnNumber: 289
+                                                    columnNumber: 302
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/GameClient.tsx",
@@ -4672,7 +4668,7 @@ function ManagerPanel({ snapshot, forms, setField, busy, onAction }) {
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "grid grid-cols-[1fr_170px] gap-3",
+                                        className: "grid grid-cols-1 gap-3 sm:grid-cols-[1fr_170px]",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Field, {
                                                 label: "Снять очки",
@@ -4691,7 +4687,7 @@ function ManagerPanel({ snapshot, forms, setField, busy, onAction }) {
                                                         playerMembershipId: playerId,
                                                         points: Number(forms.pointsDecrease)
                                                     }),
-                                                className: "mt-8 rounded-xl bg-gradient-to-r from-rose-700 to-pink-700 text-white disabled:opacity-40",
+                                                className: "rounded-xl bg-gradient-to-r from-rose-700 to-pink-700 px-4 py-4 text-white disabled:opacity-40 sm:mt-8",
                                                 style: {
                                                     fontWeight: 800
                                                 },
@@ -4846,7 +4842,7 @@ function ManagerPanel({ snapshot, forms, setField, busy, onAction }) {
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "grid lg:grid-cols-2 gap-6",
+                className: "grid gap-5 lg:grid-cols-2 lg:gap-6",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: panelClass,
@@ -4969,7 +4965,7 @@ function ManagerPanel({ snapshot, forms, setField, busy, onAction }) {
                                 className: "space-y-4",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "grid grid-cols-[1fr_150px] gap-3",
+                                        className: "grid grid-cols-1 gap-3 sm:grid-cols-[1fr_150px]",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Field, {
                                                 label: "Личный лимит, ₽",
@@ -4987,7 +4983,7 @@ function ManagerPanel({ snapshot, forms, setField, busy, onAction }) {
                                                         action: "rewardLimit",
                                                         rewardLimitRub: Number(forms.rewardLimitRub)
                                                     }),
-                                                className: "mt-8 rounded-xl bg-gradient-to-r from-amber-600 to-yellow-600 text-white disabled:opacity-40",
+                                                className: "rounded-xl bg-gradient-to-r from-amber-600 to-yellow-600 px-4 py-4 text-white disabled:opacity-40 sm:mt-8",
                                                 style: {
                                                     fontWeight: 800
                                                 },
@@ -4997,7 +4993,7 @@ function ManagerPanel({ snapshot, forms, setField, busy, onAction }) {
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/GameClient.tsx",
                                                     lineNumber: 965,
-                                                    columnNumber: 270
+                                                    columnNumber: 283
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/GameClient.tsx",
@@ -5029,7 +5025,7 @@ function ManagerPanel({ snapshot, forms, setField, busy, onAction }) {
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "grid grid-cols-2 gap-3",
+                                        className: "grid grid-cols-1 gap-3 sm:grid-cols-2",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Field, {
                                                 label: "Цена в очках",
@@ -5153,9 +5149,9 @@ _c9 = PlayerSelect;
 function SupergameVotePanel({ snapshot, busy, onVote }) {
     const current = snapshot.players.find((player)=>player.id === snapshot.session.membershipId);
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        className: "max-w-7xl mx-auto px-6 pt-8",
+        className: "mx-auto max-w-7xl px-4 pt-6 sm:px-6 sm:pt-8",
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: "relative overflow-hidden rounded-3xl border-2 border-pink-400/50 bg-gradient-to-br from-pink-950/80 via-purple-950/80 to-cyan-950/70 p-7 shadow-[0_0_70px_rgba(236,72,153,0.35)]",
+            className: "relative overflow-hidden rounded-3xl border-2 border-pink-400/50 bg-gradient-to-br from-pink-950/80 via-purple-950/80 to-cyan-950/70 p-5 shadow-[0_0_70px_rgba(236,72,153,0.35)] sm:p-7",
             children: [
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                     className: "absolute inset-0 bg-gradient-to-r from-pink-500/10 via-purple-500/10 to-cyan-500/10"
@@ -5165,7 +5161,7 @@ function SupergameVotePanel({ snapshot, busy, onVote }) {
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "relative grid lg:grid-cols-[1fr_1.2fr] gap-8",
+                    className: "relative grid gap-6 lg:grid-cols-[1fr_1.2fr] lg:gap-8",
                     children: [
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                             children: [
@@ -5200,7 +5196,7 @@ function SupergameVotePanel({ snapshot, busy, onVote }) {
                                     columnNumber: 13
                                 }, this),
                                 snapshot.session.role === "PLAYER" && current?.supergameVote === "PENDING" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    className: "flex flex-wrap gap-3 mt-6",
+                                    className: "mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap",
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                             disabled: busy,
@@ -5257,7 +5253,7 @@ function SupergameVotePanel({ snapshot, busy, onVote }) {
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                             className: "grid sm:grid-cols-2 gap-3",
                             children: snapshot.players.map((player)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    className: "rounded-2xl border border-purple-300/30 bg-slate-950/45 p-4 flex items-center justify-between",
+                                    className: "flex flex-col gap-2 rounded-2xl border border-purple-300/30 bg-slate-950/45 p-4 sm:flex-row sm:items-center sm:justify-between",
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                             className: "text-white",
@@ -5313,10 +5309,10 @@ function SupergameVotePanel({ snapshot, busy, onVote }) {
 _c10 = SupergameVotePanel;
 function Supergame({ snapshot, revealedLetters, timer }) {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        className: "max-w-6xl mx-auto px-6 py-16",
+        className: "mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-16",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "relative mb-16",
+                className: "relative mb-10 sm:mb-16",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "absolute inset-0 bg-gradient-to-r from-pink-500/40 via-purple-500/40 to-cyan-500/40 blur-[100px] animate-pulse"
@@ -5329,7 +5325,7 @@ function Supergame({ snapshot, revealedLetters, timer }) {
                         className: "relative text-center",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "text-8xl mb-6 drop-shadow-[0_0_40px_rgba(251,191,36,1)] animate-pulse",
+                                className: "mb-4 animate-pulse text-6xl drop-shadow-[0_0_40px_rgba(251,191,36,1)] sm:mb-6 sm:text-8xl",
                                 children: "★"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/GameClient.tsx",
@@ -5337,7 +5333,7 @@ function Supergame({ snapshot, revealedLetters, timer }) {
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-                                className: "text-8xl bg-gradient-to-r from-pink-200 via-purple-100 to-cyan-200 bg-clip-text text-transparent mb-6 uppercase tracking-wider animate-pulse",
+                                className: "mb-6 animate-pulse bg-gradient-to-r from-pink-200 via-purple-100 to-cyan-200 bg-clip-text text-5xl uppercase tracking-wider text-transparent sm:text-7xl lg:text-8xl",
                                 style: {
                                     fontWeight: 900
                                 },
@@ -5348,14 +5344,14 @@ function Supergame({ snapshot, revealedLetters, timer }) {
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "w-64 h-2 mx-auto bg-gradient-to-r from-pink-400 via-purple-400 to-cyan-400 rounded-full shadow-[0_0_30px_rgba(168,85,247,0.8)] mb-6"
+                                className: "mx-auto mb-6 h-2 w-40 rounded-full bg-gradient-to-r from-pink-400 via-purple-400 to-cyan-400 shadow-[0_0_30px_rgba(168,85,247,0.8)] sm:w-64"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/GameClient.tsx",
                                 lineNumber: 1032,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                className: "text-purple-200 text-3xl uppercase tracking-widest",
+                                className: "text-xl uppercase tracking-widest text-purple-200 sm:text-3xl",
                                 style: {
                                     fontWeight: 700
                                 },
@@ -5378,7 +5374,7 @@ function Supergame({ snapshot, revealedLetters, timer }) {
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "grid md:grid-cols-3 gap-6 mb-8",
+                className: "mb-8 grid gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$components$2f$StatCard$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["StatCard"], {
                         title: "Статус",
@@ -5420,7 +5416,7 @@ function Supergame({ snapshot, revealedLetters, timer }) {
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "bg-gradient-to-br from-pink-500/20 via-purple-500/20 to-cyan-500/20 rounded-2xl p-8 border-2 border-pink-400/50 shadow-[0_0_60px_rgba(236,72,153,0.4)] mb-8",
+                className: "mb-8 rounded-2xl border-2 border-pink-400/50 bg-gradient-to-br from-pink-500/20 via-purple-500/20 to-cyan-500/20 p-5 shadow-[0_0_60px_rgba(236,72,153,0.4)] sm:p-8",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                         className: "text-2xl text-pink-200 mb-3 text-center uppercase tracking-wide",
@@ -5434,7 +5430,7 @@ function Supergame({ snapshot, revealedLetters, timer }) {
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                        className: "text-center text-white text-2xl mb-6",
+                        className: "mb-6 text-center text-lg text-white sm:text-2xl",
                         style: {
                             fontWeight: 800
                         },
@@ -5502,7 +5498,7 @@ function FeedbackOverlay({ feedback, onClose }) {
         }
     }[feedback.kind];
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        className: "jsx-365706d27b54782e" + " " + "fixed inset-0 z-40 pointer-events-none flex items-center justify-center px-6",
+        className: "jsx-365706d27b54782e" + " " + "pointer-events-none fixed inset-0 z-40 flex items-center justify-center px-4 sm:px-6",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "jsx-365706d27b54782e" + " " + `absolute inset-0 bg-gradient-radial ${styles.beam} opacity-70 animate-pulse`
@@ -5515,7 +5511,7 @@ function FeedbackOverlay({ feedback, onClose }) {
                 style: {
                     animation: feedback.kind === "letter-wrong" ? "feedbackShake 0.5s ease-out, feedbackFade 10s ease-out forwards" : "feedbackPop 0.55s ease-out, feedbackFade 10s ease-out forwards"
                 },
-                className: "jsx-365706d27b54782e" + " " + `relative pointer-events-auto max-w-lg w-full rounded-3xl border-2 p-8 text-center backdrop-blur-xl ${styles.ring}`,
+                className: "jsx-365706d27b54782e" + " " + `relative pointer-events-auto w-full max-w-lg rounded-3xl border-2 p-5 text-center backdrop-blur-xl sm:p-8 ${styles.ring}`,
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                         onClick: onClose,
@@ -5531,7 +5527,7 @@ function FeedbackOverlay({ feedback, onClose }) {
                         style: {
                             fontWeight: 900
                         },
-                        className: "jsx-365706d27b54782e" + " " + "mx-auto mb-4 flex h-20 w-20 items-center justify-center rounded-full border-2 border-white/40 bg-white/10 text-5xl",
+                        className: "jsx-365706d27b54782e" + " " + "mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full border-2 border-white/40 bg-white/10 text-4xl sm:h-20 sm:w-20 sm:text-5xl",
                         children: styles.mark
                     }, void 0, false, {
                         fileName: "[project]/src/app/GameClient.tsx",
@@ -5542,7 +5538,7 @@ function FeedbackOverlay({ feedback, onClose }) {
                         style: {
                             fontWeight: 900
                         },
-                        className: "jsx-365706d27b54782e" + " " + "text-3xl mb-2",
+                        className: "jsx-365706d27b54782e" + " " + "mb-2 text-2xl sm:text-3xl",
                         children: feedback.title
                     }, void 0, false, {
                         fileName: "[project]/src/app/GameClient.tsx",
