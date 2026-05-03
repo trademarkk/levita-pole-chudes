@@ -1,0 +1,16 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/game/letter/route": "app/api/game/letter/route.js",
+  "/api/game/phrase/route": "app/api/game/phrase/route.js",
+  "/api/game/spin/route": "app/api/game/spin/route.js",
+  "/api/manager/route": "app/api/manager/route.js",
+  "/api/rewards/claim/route": "app/api/rewards/claim/route.js",
+  "/api/rooms/join/route": "app/api/rooms/join/route.js",
+  "/api/rooms/manager/route": "app/api/rooms/manager/route.js",
+  "/api/rooms/route": "app/api/rooms/route.js",
+  "/api/session/leave/route": "app/api/session/leave/route.js",
+  "/api/snapshot/route": "app/api/snapshot/route.js",
+  "/api/supergame/vote/route": "app/api/supergame/vote/route.js",
+  "/page": "app/page.js"
+}

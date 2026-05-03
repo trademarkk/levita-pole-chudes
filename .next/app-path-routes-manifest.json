@@ -1,0 +1,16 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/game/letter/route": "/api/game/letter",
+  "/api/game/phrase/route": "/api/game/phrase",
+  "/api/game/spin/route": "/api/game/spin",
+  "/api/manager/route": "/api/manager",
+  "/api/rewards/claim/route": "/api/rewards/claim",
+  "/api/rooms/join/route": "/api/rooms/join",
+  "/api/rooms/manager/route": "/api/rooms/manager",
+  "/api/rooms/route": "/api/rooms",
+  "/api/session/leave/route": "/api/session/leave",
+  "/api/snapshot/route": "/api/snapshot",
+  "/api/supergame/vote/route": "/api/supergame/vote",
+  "/page": "/"
+}

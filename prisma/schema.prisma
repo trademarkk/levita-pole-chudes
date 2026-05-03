@@ -1,0 +1,265 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+enum RoomRole {
+  MANAGER
+  PLAYER
+}
+
+enum SeasonStatus {
+  DRAFT
+  ACTIVE
+  FINISHED
+}
+
+enum PhraseStatus {
+  ACTIVE
+  FUTURE
+  SUPERGAME
+  SOLVED
+}
+
+enum EventType {
+  ROOM_CREATED
+  PLAYER_JOINED
+  SALE
+  SPINS_ADDED
+  SPIN
+  LETTER
+  PHRASE
+  REWARD
+  SEASON
+  SUPERGAME
+}
+
+enum SupergameVote {
+  PENDING
+  ACCEPTED
+  DECLINED
+}
+
+enum WheelSectorKind {
+  POINTS
+  MULTIPLIER
+  OPEN_LETTER
+  EMPTY
+}
+
+model Room {
+  id           String           @id @default(cuid())
+  code         String           @unique
+  title        String
+  passwordHash String
+  passwordSalt String
+  rewardLimitRub Int            @default(2000)
+  createdAt    DateTime         @default(now())
+  updatedAt    DateTime         @updatedAt
+  memberships  RoomMembership[]
+  seasons      Season[]
+  phrases      Phrase[]
+  rewards      Reward[]
+  events       GameEvent[]
+  spinRights   SpinRight[]
+  sectors      WheelSector[]
+  spins        Spin[]
+  letters      LetterOpen[]
+  rewardClaims RewardClaim[]
+  sales        Sale[]
+}
+
+model User {
+  id          String           @id @default(cuid())
+  name        String
+  createdAt   DateTime         @default(now())
+  memberships RoomMembership[]
+}
+
+model RoomMembership {
+  id                String        @id @default(cuid())
+  roomId            String
+  userId            String
+  role              RoomRole
+  points            Int           @default(0)
+  totalRewardRub    Int           @default(0)
+  salesCount        Int           @default(0)
+  salesAmount       Int           @default(0)
+  successfulGuesses Int           @default(0)
+  supergameVote     SupergameVote @default(PENDING)
+  rewardMultiplier  Float         @default(1)
+  createdAt         DateTime      @default(now())
+  room              Room          @relation(fields: [roomId], references: [id], onDelete: Cascade)
+  user              User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  events            GameEvent[]
+  spinRights        SpinRight[]
+  spins             Spin[]
+  letters           LetterOpen[]
+  rewardClaims      RewardClaim[]
+  sales             Sale[]
+
+  @@unique([roomId, userId])
+  @@index([roomId, role])
+}
+
+model Season {
+  id              String       @id @default(cuid())
+  roomId          String
+  title           String
+  status          SeasonStatus @default(DRAFT)
+  startDate       DateTime?
+  endDate         DateTime?
+  supergameActive Boolean      @default(false)
+  supergameVoting Boolean      @default(false)
+  supergameStartedAt DateTime?
+  supergameEndsAt DateTime?
+  createdAt       DateTime     @default(now())
+  room            Room         @relation(fields: [roomId], references: [id], onDelete: Cascade)
+  phrases         Phrase[]
+
+  @@index([roomId, status])
+}
+
+model Phrase {
+  id        String       @id @default(cuid())
+  roomId    String
+  seasonId  String?
+  question  String       @default("")
+  text      String
+  status    PhraseStatus @default(FUTURE)
+  createdAt DateTime     @default(now())
+  updatedAt DateTime     @updatedAt
+  expiresAt DateTime?
+  room      Room         @relation(fields: [roomId], references: [id], onDelete: Cascade)
+  season    Season?      @relation(fields: [seasonId], references: [id], onDelete: SetNull)
+  letters   LetterOpen[]
+
+  @@index([roomId, status])
+}
+
+model Reward {
+  id           String        @id @default(cuid())
+  roomId       String
+  label        String
+  description  String
+  pointsCost   Int
+  rubleValue   Int
+  available    Boolean       @default(true)
+  createdAt    DateTime      @default(now())
+  updatedAt    DateTime      @updatedAt
+  room         Room          @relation(fields: [roomId], references: [id], onDelete: Cascade)
+  rewardClaims RewardClaim[]
+
+  @@index([roomId, available])
+}
+
+model Sale {
+  id           String         @id @default(cuid())
+  roomId       String
+  membershipId String
+  amount       Int
+  spinCount    Int            @default(1)
+  createdAt    DateTime       @default(now())
+  room         Room           @relation(fields: [roomId], references: [id], onDelete: Cascade)
+  membership   RoomMembership @relation(fields: [membershipId], references: [id], onDelete: Cascade)
+}
+
+model GameEvent {
+  id           String          @id @default(cuid())
+  roomId       String
+  membershipId String?
+  type         EventType
+  message      String
+  points       Int?
+  spinCount    Int?
+  createdAt    DateTime        @default(now())
+  room         Room            @relation(fields: [roomId], references: [id], onDelete: Cascade)
+  membership   RoomMembership? @relation(fields: [membershipId], references: [id], onDelete: SetNull)
+
+  @@index([roomId, createdAt])
+}
+
+model SpinRight {
+  id           String         @id @default(cuid())
+  roomId       String
+  membershipId String
+  source       String         @default("manager")
+  usedAt       DateTime?
+  createdAt    DateTime       @default(now())
+  room         Room           @relation(fields: [roomId], references: [id], onDelete: Cascade)
+  membership   RoomMembership @relation(fields: [membershipId], references: [id], onDelete: Cascade)
+
+  @@index([roomId, membershipId, usedAt])
+}
+
+model WheelSector {
+  id       String          @id @default(cuid())
+  roomId   String
+  label    String
+  kind     WheelSectorKind
+  points   Int?
+  active   Boolean         @default(true)
+  position Int
+  room     Room            @relation(fields: [roomId], references: [id], onDelete: Cascade)
+  spins    Spin[]
+
+  @@unique([roomId, label])
+  @@index([roomId, active])
+}
+
+model Spin {
+  id           String         @id @default(cuid())
+  roomId       String
+  membershipId String
+  sectorId     String
+  sectorLabel  String
+  pointsValue  Int?
+  resolvedAt   DateTime?
+  createdAt    DateTime       @default(now())
+  room         Room           @relation(fields: [roomId], references: [id], onDelete: Cascade)
+  membership   RoomMembership @relation(fields: [membershipId], references: [id], onDelete: Cascade)
+  sector       WheelSector    @relation(fields: [sectorId], references: [id], onDelete: Restrict)
+  letters      LetterOpen[]
+
+  @@index([roomId, membershipId, createdAt])
+}
+
+model LetterOpen {
+  id            String         @id @default(cuid())
+  roomId        String
+  phraseId      String
+  membershipId  String
+  spinId        String?
+  letter        String
+  pointsAwarded Int            @default(0)
+  createdAt     DateTime       @default(now())
+  room          Room           @relation(fields: [roomId], references: [id], onDelete: Cascade)
+  phrase        Phrase         @relation(fields: [phraseId], references: [id], onDelete: Cascade)
+  membership    RoomMembership @relation(fields: [membershipId], references: [id], onDelete: Cascade)
+  spin          Spin?          @relation(fields: [spinId], references: [id], onDelete: SetNull)
+
+  @@unique([phraseId, letter])
+  @@index([roomId, phraseId])
+}
+
+model RewardClaim {
+  id           String         @id @default(cuid())
+  roomId       String
+  membershipId String
+  rewardId     String
+  pointsCost   Int
+  rubleValue   Int
+  createdAt    DateTime       @default(now())
+  issuedAt     DateTime?
+  room         Room           @relation(fields: [roomId], references: [id], onDelete: Cascade)
+  membership   RoomMembership @relation(fields: [membershipId], references: [id], onDelete: Cascade)
+  reward       Reward         @relation(fields: [rewardId], references: [id], onDelete: Restrict)
+
+  @@index([roomId, membershipId])
+  @@index([roomId, issuedAt])
+}

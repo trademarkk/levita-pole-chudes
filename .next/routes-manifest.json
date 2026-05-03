@@ -1,0 +1,129 @@
+{
+  "version": 3,
+  "pages404": true,
+  "appType": "app",
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "onMatchHeaders": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/api/game/letter",
+      "regex": "^/api/game/letter(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/game/letter(?:/)?$"
+    },
+    {
+      "page": "/api/game/phrase",
+      "regex": "^/api/game/phrase(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/game/phrase(?:/)?$"
+    },
+    {
+      "page": "/api/game/spin",
+      "regex": "^/api/game/spin(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/game/spin(?:/)?$"
+    },
+    {
+      "page": "/api/manager",
+      "regex": "^/api/manager(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/manager(?:/)?$"
+    },
+    {
+      "page": "/api/rewards/claim",
+      "regex": "^/api/rewards/claim(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/rewards/claim(?:/)?$"
+    },
+    {
+      "page": "/api/rooms",
+      "regex": "^/api/rooms(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/rooms(?:/)?$"
+    },
+    {
+      "page": "/api/rooms/join",
+      "regex": "^/api/rooms/join(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/rooms/join(?:/)?$"
+    },
+    {
+      "page": "/api/rooms/manager",
+      "regex": "^/api/rooms/manager(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/rooms/manager(?:/)?$"
+    },
+    {
+      "page": "/api/session/leave",
+      "regex": "^/api/session/leave(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/session/leave(?:/)?$"
+    },
+    {
+      "page": "/api/snapshot",
+      "regex": "^/api/snapshot(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/snapshot(?:/)?$"
+    },
+    {
+      "page": "/api/supergame/vote",
+      "regex": "^/api/supergame/vote(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/supergame/vote(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}
